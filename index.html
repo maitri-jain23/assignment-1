@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Background Example</title>
+  <style>
+    body {
+      background-color: #ADD8E6; /* Light Blue */
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+
+    #demo {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>JavaScript with Background</h2>
+  
+  <button onclick="showMessage()">Click Me!</button>
+
+  <p id="demo"></p>
+
+  <script>
+    function showMessage() {
+      document.getElementById("demo").innerHTML = "Hello, this message is from JavaScript!";
+    }
+  </script>
+
+</body>
+</html>
